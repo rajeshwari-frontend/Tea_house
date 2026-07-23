@@ -33,3 +33,19 @@
   width: 550px;
   border-radius: 20px;
 }
+@media screen and (max-width:768px){
+  .hero{
+    flex-direction:column;
+    text-align:center;
+    padding:40px 20px;
+  }
+
+  .hero-content h1{
+    font-size:45px;
+  }
+
+  .hero-image img{
+    width:100%;
+    margin-top:25px;
+  }
+}
