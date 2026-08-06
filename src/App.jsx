@@ -1,17 +1,21 @@
 import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import About  from "./components/About";
-import Menu from "./components/Menu";
-import Contact from "./components/Contact";
+import Home from "./pages/Home";
+import AboutPage from "./pages/AboutPage";
+import MenuPage from "./pages/MenuPage";
+import ContactPage from "./pages/ContactPage";
 import Footer from "./components/Footer";
+import { Routes, Route } from "react-router-dom";
 function App() {
   return (
     <div>
+      
       <Navbar />
-      <Hero/>
-      <About/>
-      <Menu/>
-      <Contact/>
+     <Routes>
+    <Route path="/" element={<Home />} />
+    <Route path="/about" element={<AboutPage />} />
+    <Route path="/menu" element={<MenuPage />} />
+    <Route path="/contact" element={<ContactPage />} />
+  </Routes>
       <Footer/>
       
 
